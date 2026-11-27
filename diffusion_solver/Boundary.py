@@ -1,6 +1,12 @@
 import numpy as np
 
 class BC:
+    """
+    边界条件:不同边界条件会有不同效果\\
+    第一类边界条件(Dirichlet)\\
+    绝热条件(adiabatic)\\
+    对流条件(convective)
+    """
     ##将边界写入class
     DIRICHLET = 'dirichlet'
     ADIABATIC = "adiabatic"
