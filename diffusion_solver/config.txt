@@ -1,0 +1,15 @@
+{
+    "Nx": 10,
+    "Ny": 10,
+    "Lx": 1.0,
+    "Ly": 1.0,
+    "r": 1.05,
+    "Gamma": 20.0,
+    "source": 0.0,
+    "bc": {
+        "left": {"type": "DIRICHLET", "phi_D": 10.0},
+        "right": {"type": "DIRICHLET", "phi_D": 100.0},
+        "bottom": {"type": "ADIABATIC"},
+        "top": {"type": "CONVECTIVE", "phi0": 300.0, "h": 10.0}
+    }
+}
