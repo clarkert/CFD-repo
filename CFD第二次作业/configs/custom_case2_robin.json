@@ -1,0 +1,21 @@
+{
+  "name": "custom_case2_robin",
+  "description": "Case 2 physics on a graded grid; shows the convective (Robin) and zero-flux boundary input",
+  "Lx": 1.0,
+  "Ly": 1.0,
+  "rho": 1.0,
+  "u": 30.0,
+  "v": 30.0,
+  "Gamma": 20.0,
+  "source": 0.0,
+  "scheme": "upwind",
+  "Nx": 40,
+  "Ny": 40,
+  "r": 1.1,
+  "boundaries": {
+    "west":  { "type": "dirichlet", "value": 10.0 },
+    "east":  { "type": "dirichlet", "value": 100.0 },
+    "north": { "type": "convective", "h": 10.0, "phi0": 300.0 },
+    "south": { "type": "adiabatic" }
+  }
+}

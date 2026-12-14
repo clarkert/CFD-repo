@@ -1,0 +1,21 @@
+{
+  "name": "custom_case3_quick",
+  "description": "Case 3 physics, QUICK scheme, 60x60 uniform grid - example of a fully input-file driven run",
+  "Lx": 1.0,
+  "Ly": 1.0,
+  "rho": 1.0,
+  "u": 2.0,
+  "v": 2.0,
+  "Gamma": 5.0,
+  "source": 0.0,
+  "scheme": "quick",
+  "Nx": 60,
+  "Ny": 60,
+  "r": 1.0,
+  "boundaries": {
+    "west":  { "type": "dirichlet", "value": 100.0 },
+    "east":  { "type": "dirichlet", "value": 0.0 },
+    "north": { "type": "dirichlet", "value": 100.0 },
+    "south": { "type": "dirichlet", "value": 0.0 }
+  }
+}
